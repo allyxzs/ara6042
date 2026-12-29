@@ -1,0 +1,10 @@
+name: ara6042
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Sport Organizer — Running and walking planner across the city (ARA 6042, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6042:
+    main: src/main.cr
